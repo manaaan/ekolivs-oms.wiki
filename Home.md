@@ -14,7 +14,7 @@ First version of the ordering management system.
 - visibility of open, ongoing and closed orders
 - link products to suppliers to offer an easier ordering workflow
 
-## MVP - WIP
+## MVP
 - OMS UI behind authentication
 - role based permissions system
 - user account integration with fibery (?)
