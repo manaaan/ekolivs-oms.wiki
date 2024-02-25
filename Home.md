@@ -26,3 +26,8 @@ First version of the ordering management system.
   - order list page
   - order details page
   - order submit page
+
+
+# Ideas
+- demand queue system
+  - FIFO priority for demand of users and products in stock
