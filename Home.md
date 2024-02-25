@@ -5,7 +5,20 @@ Ekolivs order management system to simplify ordering process for members.
 First version of the ordering management system.
 
 ## Goals
-- enable users to create orders
+- enable users to voice their demand
+- enable users to see if their demand resulted in an order
+- enable users to see the status of that order
+- enable Inköp team to see current demand
 - enable Inköp team to submit orders
+- support shopkeepers with the order workflow for customers
 - visibility of open, ongoing and closed orders
 - link products to suppliers to offer an easier ordering workflow
+
+## MVP - WIP
+- OMS UI behind authentication
+- role based permissions system
+- 
+- Inköp area to view orders
+  - order list page
+  - order details page
+  - order submit page
