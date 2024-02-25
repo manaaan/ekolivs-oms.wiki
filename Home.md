@@ -26,8 +26,8 @@ First version of the ordering management system.
   - read products, stock and price
 - Inköp area to view orders
   - order list page
-  - order details page
-  - order submit page
+  - order details page that shows status and communication to suppliers for that order
+  - order submit page to template emails to suppliers
 
 
 # Ideas
