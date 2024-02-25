@@ -17,12 +17,13 @@ First version of the ordering management system.
 ## MVP - WIP
 - OMS UI behind authentication
 - role based permissions system
-- user area to enter demand and see status of demand
-- Zettle API integration
-  - read products, stock and price
+- user account integration with fibery (?)
 - messaging system
   - order updates via slack
   - order updates via email
+- user area to enter demand and see status of demand
+- Zettle API integration
+  - read products, stock and price
 - Inköp area to view orders
   - order list page
   - order details page
