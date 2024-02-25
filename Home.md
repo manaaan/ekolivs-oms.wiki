@@ -17,6 +17,7 @@ First version of the ordering management system.
 ## MVP - WIP
 - OMS UI behind authentication
 - role based permissions system
+- user area to enter demand and see status of demand
 - Zettle API integration
   - read products, stock and price
 - messaging system
