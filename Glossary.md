@@ -1,0 +1,9 @@
+Defines specific language for Ekolivs:
+
+| Title | Description |
+| --- | --- |
+| Group | A working group within Ekolivs that takes care of a specific area of our cooperative. There are four groups: PR, Inköp, Butik, Ekonomi |
+| PR | Public relations working group of members |
+| Inköp | Member working group that handles all orders and deliveries |
+| Butik | Member working group that cleans the store and takes care of decorations |
+| Ekonomi | Member working group that pays the bills, keeps track of the economic situation and does book keeping |
