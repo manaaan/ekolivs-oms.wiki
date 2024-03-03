@@ -11,6 +11,7 @@ Defines specific language for Ekolivs:
 | Demand | A demand of a member for a single or multiple products, that they send to the Inköp group. |
 | Order | An order done by the Inköp group to an external supplier. |
 | --- | --- |
+| Shopkeeper | Person being in the store to handle transactions with customers and suppliers. |
 
 | Order status | Description |
 | --- | --- |
