@@ -15,6 +15,7 @@ First version of the ordering management system.
 - link products to suppliers to offer an easier ordering workflow
 
 ## MVP
+
 - OMS UI behind authentication
 - role based permissions system
 - user account integration with fibery (?)
@@ -28,7 +29,6 @@ First version of the ordering management system.
   - order list page
   - order details page that shows status, estimated arrival, history and communication to suppliers for that order
   - order submit page to template emails to suppliers
-
 
 # Ideas
 - demand queue system
