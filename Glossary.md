@@ -17,6 +17,6 @@ Defines specific language for Ekolivs:
 | Demand received | --- |
 | Demand accepted / rejected | --- |
 | Order sent | --- |
-| Order received / Demand fulfilled | The order has been received in general, but might not contain all items we've ordered exactly. |
+| Demand fulfilled | The order has been received in general, but might not contain all items we've ordered exactly. |
 | Demand fulfilled | The order contained the demand, so it has been fulfilled and can be collected. |
 | Demand collected | The member has collected the order. |
