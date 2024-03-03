@@ -15,4 +15,4 @@ A demand has one of the statuses:
 
    The member has collected the order.
 
-A demand should have a lifetime, of max. 3 months afterwards it will be autoclosed.
+A demand has a lifetime, of max. 3 months afterwards it will be autoclosed.
