@@ -7,3 +7,6 @@ Defines specific language for Ekolivs:
 | Inköp | Member working group that handles all orders and deliveries |
 | Butik | Member working group that cleans the store and takes care of decorations |
 | Ekonomi | Member working group that pays the bills, keeps track of the economic situation and does book keeping |
+| --- | --- |
+| Demand | A demand of a member for a single or multiple products, that they send to the Inköp group. |
+| Order | An order done by the Inköp group to an external supplier. |
