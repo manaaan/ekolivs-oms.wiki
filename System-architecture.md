@@ -7,13 +7,18 @@ C4Context
     Person(inkop, "Inköp", "A member of the Inköp team")
     Person_Ext(customer, "Customer", "A customer of Ekolivs")
 
-    Enterprise_Boundary(oms, "Order Management System") { 
-      System(store, "Store App", "PWA on iPad in store")
-      System(oms_frontend, "OMS Frontend", "Website to interact with OMS")
-      System(order_service, "Order service", "Manage orders")
-      SystemDb_Ext(oms_db, "NoSQL DB", "Firestore DB for OMS")
-      System(product_service, "Product service", "Manages stock and supplier")
-      System(demand_service, "Demand service", "Manage demands")
+    Enterprise_Boundary(oms, "Order Management System") {
+      Enterprise_Boundary(oms_frontend, "OMS Frontend") {
+        System(oms_store, "Store App", "PWA on iPad in store")
+        System(oms_website, "OMS Frontend", "Website to interact with OMS")
+      }
+
+      Enterprise_Boundary(oms_backend, "OMS Backend") {
+        SystemDb_Ext(oms_db, "NoSQL DB", "Firestore DB for OMS")
+        System(order_service, "Order service", "Manage orders")
+        System(demand_service, "Demand service", "Manage demands")
+        System(product_service, "Product service", "Manages stock and supplier")
+      }
     }
 
     Enterprise_Boundary(ext, "External Systems") {
@@ -28,9 +33,9 @@ C4Context
     }
   }
 
-Rel(shopkeeper, store, "")
-Rel(member, oms_frontend, "")
-Rel(inkop, oms_frontend, "")
+Rel(shopkeeper, oms_store, "")
+Rel(member, oms_website, "")
+Rel(inkop, oms_website, "")
 
 Rel(product_service, zettle, "")
 Rel(demand_service, slack, "")
