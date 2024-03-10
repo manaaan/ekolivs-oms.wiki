@@ -9,6 +9,7 @@ C4Context
 
     Enterprise_Boundary(oms, "oms") { 
       System(store, "Store App", "PWA on iPad in store")
+      System(oms_frontend, "OMS Frontend", "Website to interact with OMS")
     }
 
     Enterprise_Boundary(auth, "auth-service") { 
@@ -18,4 +19,6 @@ C4Context
   }
 
 Rel(shopkeeper, store, "uses")
+Rel(member, oms_frontend, "manage own demands")
+Rel(inkop, oms_frontend, "view demands and manage orders")
 ```
