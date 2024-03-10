@@ -1,20 +1,21 @@
 ```mermaid
 C4Context
-    title System Context diagram for Ekolivs Ordering Management System
-    Enterprise_Boundary(ekolivs, "Ekolivs") {
-        Person_Ext(customer, "Customer", "A customer of Ekolivs")
-        Person(member, "Member", "A member of Ekolivs")
-        Person(shopkeeper, "Shopkeeper", "A shopkeeper of Ekolivs")
-        Person(inkop, "Inköp", "A member of the Inköp team")
+  title System Context diagram for Ekolivs Ordering Management System
+  Enterprise_Boundary(ekolivs, "Ekolivs") {
+    Person_Ext(customer, "Customer", "A customer of Ekolivs")
+    Person(member, "Member", "A member of Ekolivs")
+    Person(shopkeeper, "Shopkeeper", "A shopkeeper of Ekolivs")
+    Person(inkop, "Inköp", "A member of the Inköp team")
 
-        Enterprise_Boundary(oms, "oms") { 
-            System(store, "Store App", "PWA on iPad in store")
-        }
-
-        Enterprise_Boundary(auth, "auth-service") { 
-            System(auth, "Authorization service", "Login and permission management for members")
-            Person(admin, "Admin", "Admin for member management")
-        }
+    Enterprise_Boundary(oms, "oms") { 
+      System(store, "Store App", "PWA on iPad in store")
     }
-    Rel(shopkeeper, store, "uses")
+
+    Enterprise_Boundary(auth, "auth-service") { 
+      System(auth, "Authorization service", "Login and permission management for members")
+      Person(admin, "Admin", "Admin for member management")
+    }
+  }
+
+Rel(shopkeeper, store, "uses")
 ```
