@@ -16,10 +16,12 @@ The communication to external services might be gRPC.
 
 For CRUD operations use these prefixes for a resource.
 
-READ: get
-CREATE: create
-UPDATE: update
-DELETE: delete
+| CRUD   | prefix |   |   |   |
+|--------|--------|---|---|---|
+| read   | create |   |   |   |
+| create | create |   |   |   |
+| update | update |   |   |   |
+| delete | delete |   |   |   |
 
 For list endpoints use plural names, e.g. `getDemands`. For update and create use singular `createDemand`, `updateDemand` and `deleteDemand`. For specific case you might use singular with the `get` prefix, if you are sure, there will only ever be one entity returned for the resource.
 
