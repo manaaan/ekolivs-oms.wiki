@@ -18,7 +18,7 @@ For CRUD operations use these prefixes for a resource.
 
 | CRUD   | prefix |
 |--------|--------|
-| read   | create |
+| read   | get |
 | create | create |
 | update | update |
 | delete | delete |
