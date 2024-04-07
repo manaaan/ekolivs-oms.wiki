@@ -11,3 +11,16 @@ The frontend will be a Next.js with TypeScript
 The communication between internal service must be gRPC.
 
 The communication to external services might be gRPC.
+
+# Naming
+
+For CRUD operations use these prefixes for a resource.
+
+READ: get
+CREATE: create
+UPDATE: update
+DELETE: delete
+
+For list endpoints use plural names, e.g. `getDemands`. For update and create use singular `createDemand`, `updateDemand` and `deleteDemand`. For specific case you might use singular with the `get` prefix, if you are sure, there will only ever be one entity returned for the resource.
+
+If you read from an external resource use the prefix `fetch`, e.g. `fetchPrices` (from Zettle).
