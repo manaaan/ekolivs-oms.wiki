@@ -4,7 +4,7 @@ All code and documentation must be present on GitHub.
 
 The main backend language will be Go.
 
-The frontend will be React with TypeScript utilising [Redefine](https://refine.dev/docs/)
+The frontend will be a Next.js with TypeScript
 
 # Architecture
 
