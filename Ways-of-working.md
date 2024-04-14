@@ -34,4 +34,5 @@ We use the [git-flow](https://www.atlassian.com/git/tutorials/comparing-workflow
 _Example_
 
 Branch: `feature/1-product-overview`
+
 Commit: `1: Added endpoint to return products`
