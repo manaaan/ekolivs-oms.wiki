@@ -16,3 +16,13 @@ A demand has one of the statuses:
    The member has collected the order.
 
 A demand has a lifetime, of max. 3 months afterwards it will be autoclosed.
+
+## Structure of demand
+
+| Demand | | | DemandStatus | |
+| --- | --- | --- | --- | --- |
+| id | uuid | | id | uuid |
+| demandPositions | DemandPosition[] | | productId | Product['ID'] |
+| creationDate | Date | | count | int |
+| fulfilmentDate | Date | | position | int |
+| status | DemandStatus | | | |
