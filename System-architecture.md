@@ -42,3 +42,7 @@ Rel(demand_service, slack, "")
 Rel(order_service, slack, "")
 Rel(order_service, gmail, "")
 ```
+
+
+## Communication between services
+![image](https://github.com/user-attachments/assets/d084358b-9be1-4a6d-aae9-e668d7f68d82)
