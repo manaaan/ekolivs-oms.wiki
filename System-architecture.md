@@ -45,4 +45,5 @@ Rel(order_service, gmail, "")
 
 
 ## Communication between services
-![image](https://github.com/user-attachments/assets/d084358b-9be1-4a6d-aae9-e668d7f68d82)
+![image](https://github.com/user-attachments/assets/37703b96-f28d-4282-9793-94a4779b39f6)
+
