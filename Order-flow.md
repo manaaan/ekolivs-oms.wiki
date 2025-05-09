@@ -1,1 +1,20 @@
 Process how we create, sent and receive an order and handle it's contents.
+
+These are the statuses of an order:
+
+| Order status | Description |
+| --- | --- |
+| Order prepared | Draft version of the order that contains what, we're planning to send in as order. |
+| Order sent | Order has been finalized and sent to supplier. |
+| Order accepted / rejected | Supplier has confirmed or rejected order and will provide an expected delivery date. |
+| Order received | The order has been received, but might not contain all items we've ordered exactly. |
+
+## Data structure of order
+
+| Order | | | OrderItem | |
+| --- | --- | --- | --- | --- |
+| id | uuid | | id | uuid |
+| demandPositions | DemandPosition[] | | productId | Product['ID'] |
+| creationDate | Date | | count | int |
+| fulfilmentDate | Date | | position | int |
+| status | DemandStatus | | | |
