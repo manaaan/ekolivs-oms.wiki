@@ -14,7 +14,7 @@ Defines specific language for Ekolivs:
 | --- | --- |
 | Shopkeeper | Person being in the store to handle transactions with customers and suppliers. |
 
-| Order status | Description |
+| Demand status | Description |
 | --- | --- |
 | Demand received | --- |
 | Demand accepted / rejected | --- |
@@ -22,3 +22,10 @@ Defines specific language for Ekolivs:
 | Order received | The order has been received in general, but might not contain all items we've ordered exactly. |
 | Demand fulfilled | The order contained the demand, so it has been fulfilled and can be collected. |
 | Demand collected | The member has collected the order. |
+
+| Order status | Description |
+| --- | --- |
+| Order prepared | Draft version of the order that contains what, we're planning to send in as order. |
+| Order sent | Order has been finalized and sent to supplier. |
+| Order accepted / rejected | Supplier has confirmed or rejected order and will provide an expected delivery date. |
+| Order received | The order has been received, but might not contain all items we've ordered exactly. |
