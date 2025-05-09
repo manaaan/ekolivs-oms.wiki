@@ -11,10 +11,11 @@ These are the statuses of an order:
 
 ## Data structure of order
 
-| Order | | | OrderItem | |
+| Order | | | OrderPosition | |
 | --- | --- | --- | --- | --- |
 | id | uuid | | id | uuid |
-| demandPositions | DemandPosition[] | | productId | Product['ID'] |
-| creationDate | Date | | count | int |
+| orderPositions | OrderPosition[] | | productId | Product['ID'] |
+| creationDate | Date | | productName | string |
 | fulfilmentDate | Date | | position | int |
-| status | DemandStatus | | | |
+| status | OrderStatus | | | |
+| supplier | string | | | |
