@@ -4,9 +4,9 @@ A demand has one of the statuses:
 
 | Demand status | Description |
 | --- | --- |
-| Demand received | --- |
-| Demand accepted / rejected | --- |
-| Order sent | --- |
+| Demand received | Member has sent in a demand. |
+| Demand accepted / rejected | Inköp determines if the demand can be fulfilled and gives preferably a date for the member when it will be ordered. |
+| Order sent | Demand has become a part of an order. |
 | Order received | The order has been received in general, but might not contain all items we've ordered exactly. |
 | Demand fulfilled | The order contained the demand, so it has been fulfilled and can be collected. |
 | Demand collected | The member has collected the order. |
