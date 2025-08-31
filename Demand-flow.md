@@ -1,6 +1,7 @@
 A demand is given by a member.
 
-A demand has one of the statuses:
+A demand position has one of the statuses, as they can differ between the demand positions.
+If statuses can be grouped, they will also be updated on the demand on top-level.
 
 | Demand status | Description |
 | --- | --- |
@@ -15,10 +16,12 @@ A demand has a lifetime, of max. 3 months afterwards it will be autoclosed.
 
 ## Structure of demand
 
-| Demand | | | DemandStatus | |
+| Demand | | | DemandPosition | |
 | --- | --- | --- | --- | --- |
 | id | uuid | | id | uuid |
 | demandPositions | DemandPosition[] | | productId | Product['ID'] |
 | creationDate | Date | | count | int |
 | fulfilmentDate | Date | | position | int |
-| status | DemandStatus | | | |
+| status | DemandStatus | | creationDate | Date |
+| | | | fulfilmentDate | Date |
+| | | | status | DemandStatus |
