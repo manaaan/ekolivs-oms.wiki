@@ -1,3 +1,4 @@
+##  Old Diagram
 ```mermaid
 C4Context
   title System Context diagram for Ekolivs Ordering Management System
@@ -42,8 +43,35 @@ Rel(demand_service, slack, "")
 Rel(order_service, slack, "")
 Rel(order_service, gmail, "")
 ```
-
-
 ## Communication between services
 ![image](https://github.com/user-attachments/assets/37703b96-f28d-4282-9793-94a4779b39f6)
+
+## New Diagram
+Let's represent first the context of the system at the bird's eyes
+```mermaid
+C4Context
+   title bird's-eye view of the Ekolivs Order Management System
+
+   Person(shopkeeper, "Shopkeeper", "A shopkeeper of Ekolivs")
+   Person(member, "Member", "A member of Ekolivs")
+   Person(inkop, "Inköp", "A member of the Inköp team")
+   Person_Ext(customer, "Customer", "A customer of Ekolivs")
+
+   System(oms, "Ekolivs Order Management System", "Allows Ekolivs members/customers to order Ekolivs Products")
+   
+   System_Ext(electronic_message, "Messaging System", "Gmail")
+   System_Ext(instant_message, "Instant Messaging System", "Slack")
+   System_Ext(pos,"Point of Sale System", "Zettle")
+   System_Ext(auth_system,"Authentication/Authorization System", "Internal system")
+
+   Rel(shopkeeper, oms, "Manages daily transactions")
+   Rel(member, oms, "Makes orders")
+   Rel(inkop, oms, "Manages orders and deliveries")
+   Rel(customer, oms, "Makes orders")
+   Rel(oms, electronic_message, "notifies the customer/member on their order")
+   Rel(oms, instant_message, "uses for internal communication")
+   Rel(oms, auth_system, "uses to authenticate and authorize system users)
+```
+
+
 
