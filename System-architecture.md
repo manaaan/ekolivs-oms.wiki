@@ -69,14 +69,11 @@ Rel(member, oms, "Makes orders")
 Rel(inkop, oms, "Manages orders and deliveries")
 Rel(customer, oms, "Makes orders")
 
-Rel(oms, electronic_message, "Sends email")
-Rel(oms, instant_message, "uses for internal communication")
-Rel(oms, pos, "uses to manage sales")
-Rel(oms, auth_system, "uses to authenticate and authorize system users")
+Rel_R(oms, electronic_message, "Sends email")
+Rel_D(oms, instant_message, "uses for internal communication")
+Rel_D(oms, pos, "uses to manage sales")
+Rel_L(oms, auth_system, "uses to authenticate and authorize system users")
    
-UpdateRelStyle(oms, electronic_message, $offsetY="-40")
-UpdateRelStyle(oms, instant_message, $offsetX="-40")
-UpdateRelStyle(oms, auth_system, $offsetY="-40")
 ```
 
 
