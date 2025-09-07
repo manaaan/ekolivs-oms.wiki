@@ -71,6 +71,7 @@ Rel(customer, oms, "Makes orders")
 
 Rel(oms, electronic_message, "Sends email")
 Rel(oms, instant_message, "uses for internal communication")
+Rel(oms, pos, "uses to manage sales")
 Rel(oms, auth_system, "uses to authenticate and authorize system users")
    
 UpdateRelStyle(oms, electronic_message, $offsetY="-40")
