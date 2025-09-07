@@ -74,8 +74,8 @@ Rel(oms, instant_message, "uses for internal communication")
 Rel(oms, auth_system, "uses to authenticate and authorize system users")
    
 UpdateRelStyle(oms, electronic_message, $offsetY="-40")
-UpdateRelStyle(oms, electronic_message, $offsetY="-40")
-UpdateRelStyle(oms, electronic_message, $offsetY="-40")
+UpdateRelStyle(oms, instant_message, $offsetX="-40")
+UpdateRelStyle(oms, auth_system, $offsetY="-40")
 ```
 
 
