@@ -68,6 +68,7 @@ C4Context
    Rel(member, oms, "Makes orders")
    Rel(inkop, oms, "Manages orders and deliveries")
    Rel(customer, oms, "Makes orders")
+
    Rel(oms, electronic_message, "notifies the customer/member on their order")
    Rel(oms, instant_message, "uses for internal communication")
    Rel(oms, auth_system, "uses to authenticate and authorize system users")
