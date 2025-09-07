@@ -57,21 +57,25 @@ C4Context
    Person(inkop, "Inköp", "A member of the Inköp team")
    Person_Ext(customer, "Customer", "A customer of Ekolivs")
 
-   System(oms, "Ekolivs Order Management System", "Allows Ekolivs members/customers to order Ekolivs Products")
+   System(oms, "Ekolivs Order Management System", "Allows Ekolivs members/customers <br/>to order Ekolivs Products")
    
    System_Ext(electronic_message, "Messaging System", "Gmail")
    System_Ext(instant_message, "Instant Messaging System", "Slack")
    System_Ext(pos,"Point of Sale System", "Zettle")
    System_Ext(auth_system,"Authentication/Authorization System", "Internal system")
 
-   Rel(shopkeeper, oms, "Manages daily transactions")
-   Rel(member, oms, "Makes orders")
-   Rel(inkop, oms, "Manages orders and deliveries")
-   Rel(customer, oms, "Makes orders")
+Rel(shopkeeper, oms, "Manages daily transactions")
+Rel(member, oms, "Makes orders")
+Rel(inkop, oms, "Manages orders and deliveries")
+Rel(customer, oms, "Makes orders")
 
-   Rel(oms, electronic_message, "notifies the customer/member on their order")
-   Rel(oms, instant_message, "uses for internal communication")
-   Rel(oms, auth_system, "uses to authenticate and authorize system users")
+Rel(oms, electronic_message, "Sends email")
+Rel(oms, instant_message, "uses for internal communication")
+Rel(oms, auth_system, "uses to authenticate and authorize system users")
+   
+UpdateRelStyle(oms, electronic_message, $offsetY="-40")
+UpdateRelStyle(oms, electronic_message, $offsetY="-40")
+UpdateRelStyle(oms, electronic_message, $offsetY="-40")
 ```
 
 
