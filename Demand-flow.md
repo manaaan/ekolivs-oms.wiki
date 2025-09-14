@@ -16,12 +16,13 @@ A demand has a lifetime, of max. 3 months afterwards it will be autoclosed.
 
 ## Structure of demand
 
-| Demand | | | DemandPosition | |
+| Demand | | | DemandArticle | |
 | --- | --- | --- | --- | --- |
 | id | uuid | | id | uuid |
-| demandPositions | DemandPosition[] | | productId | Product['ID'] |
-| creationDate | Date | | count | int |
-| fulfilmentDate | Date | | position | int |
-| status | DemandStatus | | creationDate | Date |
-| | | | fulfilmentDate | Date |
+| articles | DemandArticle[] | | demandID | Demand['ID'] |
+| creationDate | Date | | productId | Product['ID'] |
+| fulfilmentDate | Date | | amount | int |
+| member | string (e-mail) | | position | int |
 | | | | status | DemandStatus |
+| | | | fulfilmentDate | Date |
+| | | | creationDate | Date |
