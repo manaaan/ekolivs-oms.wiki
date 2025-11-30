@@ -19,3 +19,7 @@ These are the statuses of an order:
 | fulfilmentDate | Date | | position | int |
 | status | OrderStatus | | | |
 | supplier | string | | | |
+
+## Flow from Demand to Order
+
+![Demand-Order-flow-2025-11-30-2137](https://github.com/user-attachments/assets/d1171f8d-91eb-4d83-9671-f93ac9cbbbdd)
