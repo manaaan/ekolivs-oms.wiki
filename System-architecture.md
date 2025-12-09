@@ -1,4 +1,4 @@
-## New Diagram
+## Representation of the OMS Ekolivs
 Let's represent first the context of the system at the bird's eyes
 
 ```mermaid
@@ -34,6 +34,40 @@ UpdateRelStyle(oms, electronic_message, $offsetX="-35", $offsetY="-10")
 UpdateRelStyle(oms, instant_message, $offsetX="-90", $offsetY="-20")
 UpdateRelStyle(oms, auth_system, $offsetX="-90", $offsetY="-30")
 ```
+
+## Representation of the main sub-systems
+
+```mermaid
+    C4Container
+      title Container view of the Ekolivs OMS
+      Person(shopkeeper, "Shopkeeper", "A shopkeeper of Ekolivs")
+      Person(member, "Member", "A member of Ekolivs")
+      Person(inkop, "Inköp", "A member of the Inköp team")
+      Person_Ext(customer, "Customer", "A customer of Ekolivs")
+      Container_Boundary(Ekolivs, "Ekolivs OMS") {
+        Container(SPA, "Single-Page App", "Javascript, NextJS, Typescript", "Provides all the functionalities to customers via web browser")
+        Container(web_app, "Web Application", "Golang, GRPC", "Delivers the content required by customers to manage orders")
+        ContainerDb(database, "Google Firestore", "NoSQL database", "Stores all inf related to the orders, demands, and etc...") 
+      }
+
+      System_Ext(electronic_message, "Messaging System", "Gmail")
+      System_Ext(instant_message, "Instant Messaging System", "Slack")
+      System_Ext(pos,"Point of Sale System", "Zettle")
+      System_Ext(auth_system,"Authentication/Authorization System", "Internal system")
+
+      Rel(shopkeeper, SPA, "Manages daily transactions", "HTTPS")
+      Rel(member, SPA, "Makes orders", "HTTPS")
+      Rel(inkop, SPA, "Manages orders and deliveries", "HTTPS")
+      Rel(customer, SPA, "Makes orders", "HTTPS")
+
+      Rel(SPA, web_app, "get demands, products and orders info", "GRPC")
+      Rel(web_app, electronic_message, "Sends email")
+      UpdateRelStyle(web_app, electronic_message, $offsetX="-45")
+      Rel(web_app, instant_message, "uses for internal communication")
+      Rel(web_app, pos, "uses to manage sales")
+      Rel(web_app, auth_system, "uses to authenticate and authorize system users")
+```
+
 
 ##  Old Diagram
 ```mermaid
