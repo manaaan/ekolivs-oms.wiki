@@ -46,7 +46,7 @@ UpdateRelStyle(oms, auth_system, $offsetX="-90", $offsetY="-30")
       Person_Ext(customer, "Customer", "A customer of Ekolivs")
       Container_Boundary(Ekolivs, "Ekolivs OMS") {
         Container(SPA, "Single-Page App", "Javascript, NextJS, Typescript", "Provides all the functionalities to customers via web browser")
-        Container(web_app, "Web Application", "Golang, GRPC", "Delivers the content required by customers to manage orders")
+        Container(web_app, "API Application", "Golang, GRPC", "Delivers the content required by customers to manage orders")
         ContainerDb(database, "Google Firestore", "NoSQL database", "Stores all inf related to the orders, demands, and etc...") 
       }
 
@@ -62,10 +62,14 @@ UpdateRelStyle(oms, auth_system, $offsetX="-90", $offsetY="-30")
 
       Rel(SPA, web_app, "get demands, products and orders info", "GRPC")
       Rel(web_app, electronic_message, "Sends email")
-      UpdateRelStyle(web_app, electronic_message, $offsetX="-45")
+      UpdateRelStyle(web_app, electronic_message, $offsetY="-45")
       Rel(web_app, instant_message, "uses for internal communication")
+      UpdateRelStyle(web_app, instant_message, $offsetY="-45")
       Rel(web_app, pos, "uses to manage sales")
+      UpdateRelStyle(web_app, pos, $offsetY="-45")
       Rel(web_app, auth_system, "uses to authenticate and authorize system users")
+      UpdateRelStyle(web_app, auth_system, $offsetY="-45")
+      Rel(web_app, database, "read from and writes to")
 ```
 
 
