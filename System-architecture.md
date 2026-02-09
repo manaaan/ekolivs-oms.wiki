@@ -73,10 +73,10 @@ UpdateRelStyle(oms, auth_system, $offsetX="-90", $offsetY="-30")
 ```
 
 
-##  Old Diagram
+##  Different components(services) 
 ```mermaid
 C4Context
-  title System Context diagram for Ekolivs Ordering Management System
+  title System Context diagram for Ekolivs Order Management System
   Enterprise_Boundary(ekolivs, "Ekolivs") {
     Person(shopkeeper, "Shopkeeper", "A shopkeeper of Ekolivs")
     Person(member, "Member", "A member of Ekolivs")
