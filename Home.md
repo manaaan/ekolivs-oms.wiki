@@ -33,3 +33,7 @@ First version of the ordering management system.
 # Ideas
 - demand queue system
   - FIFO priority for demand of users and products in stock
+
+# Rough UX sketch
+
+![Ekolivs-OMS-UX-2026-04-12-2132](https://github.com/user-attachments/assets/54c3e50f-1671-438b-9d24-1950b355ae51)
